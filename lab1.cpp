@@ -1,5 +1,6 @@
 //	OSSD_LAB1
-
+//	ÔÙ´ÎÐÞ¸Ä 
+//	C4 branch modification
 
 #include <stdio.h>
 #include <Windows.h>
