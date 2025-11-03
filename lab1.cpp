@@ -1,6 +1,11 @@
 //	OSSD_LAB1
 //	B2 branch modification
 
+//	B1 branch modification
+//	再次修改 
+//	C4 branch modification
+// 合并后的内容：同时包含B1和C4
+
 
 #include <stdio.h>
 #include <Windows.h>
