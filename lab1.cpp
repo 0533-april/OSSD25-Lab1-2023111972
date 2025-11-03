@@ -1,4 +1,5 @@
 //	OSSD_LAB1
+//	B2 branch modification
 
 
 #include <stdio.h>
