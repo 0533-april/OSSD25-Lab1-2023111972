@@ -1,3 +1,6 @@
+//	OSSD_LAB1
+
+
 #include <stdio.h>
 #include <Windows.h>
 #include <process.h>
